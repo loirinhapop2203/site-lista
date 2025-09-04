@@ -1,14 +1,14 @@
 const input = document.getElementById("taskInput");
 const addBtn = document.getElementById("addBtn");
 const taskList = document.getElementById("taskList");
-const clock = document.getElementeById("clock");
+const clock = document.getElementById("clock");
 
 // Função para adicionar tarefa 
 function addTask() {
     const taskText = input.value.trim();
     if (taskText === "") return;
 
-    const li = document.createElemente("li");
+    const li = document.createElement("li");
     li.textContent = taskText;
 
     // Marcar como concluida 
@@ -25,7 +25,7 @@ function addTask() {
         li.remove();
     };
 
-    li.appenChild(delBtn);
+    li.appendChild(delBtn);
     taskList.appendChild(li);
     input.value = "";
 }
